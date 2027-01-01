@@ -1,0 +1,444 @@
+[
+ {
+  "status": "found_unvalidated",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    200,
+    "{\n  \"version\":\"0.1\",\n  \"domain\":\"example.org\",\n  \"revision\":7,\n  \"valid_from\":\"2027-01-01T00:00:00Z\",\n  \"valid_until\":\"2027-04-01T00:00:00Z\",\n  \"channels\":{\"email\":\"declined\",\"phone\":\"unspecified\",\"linkedin\":\"declined\",\"supplier_portal\":\"accepted\"},\n  \"preferred\":[\"supplier_portal\"],\n  \"interests\":[\"automation\",\"energy-efficiency\"],\n  \"excluded_topics\":[\"insurance\",\"webdesign\",\"recruiting\"],\n  \"routes\":[{\"id\":\"buy\",\"channel\":\"supplier_portal\",\"destination\":\"https://example.org/angebote\",\"topics\":[\"automation\"]}],\n  \"requests\":[{\"id\":\"rfq-17\",\"topic\":\"automation\",\"title\":\"Zeiterfassung für 35 Beschäftigte\",\"route\":\"buy\",\"deadline\":\"2027-02-01T00:00:00Z\",\"status\":\"open\"}],\n  \"directory\":{\"list\":true,\"publish_interests\":true,\"publish_requests\":true}\n}\n"
+   ]
+  }
+ },
+ {
+  "status": "found_unvalidated",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><meta content=\"/data/rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ],
+   "https://example.org/data/rules.json": [
+    200,
+    "{\n  \"version\":\"0.1\",\n  \"domain\":\"example.org\",\n  \"revision\":7,\n  \"valid_from\":\"2027-01-01T00:00:00Z\",\n  \"valid_until\":\"2027-04-01T00:00:00Z\",\n  \"channels\":{\"email\":\"declined\",\"phone\":\"unspecified\",\"linkedin\":\"declined\",\"supplier_portal\":\"accepted\"},\n  \"preferred\":[\"supplier_portal\"],\n  \"interests\":[\"automation\",\"energy-efficiency\"],\n  \"excluded_topics\":[\"insurance\",\"webdesign\",\"recruiting\"],\n  \"routes\":[{\"id\":\"buy\",\"channel\":\"supplier_portal\",\"destination\":\"https://example.org/angebote\",\"topics\":[\"automation\"]}],\n  \"requests\":[{\"id\":\"rfq-17\",\"topic\":\"automation\",\"title\":\"Zeiterfassung für 35 Beschäftigte\",\"route\":\"buy\",\"deadline\":\"2027-02-01T00:00:00Z\",\"status\":\"open\"}],\n  \"directory\":{\"list\":true,\"publish_interests\":true,\"publish_requests\":true}\n}\n"
+   ]
+  }
+ },
+ {
+  "status": "linked_unavailable",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><meta content=\"/data/rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ],
+   "https://example.org/data/rules.json": [
+    404,
+    ""
+   ]
+  }
+ },
+ {
+  "status": "linked_unavailable",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><meta content=\"/contactpolicy.json\" name=\"contact-policy\"></head><body></body></html>"
+   ]
+  }
+ },
+ {
+  "status": "not_found",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head></head><body></body></html>"
+   ]
+  }
+ },
+ {
+  "status": "unavailable",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    503,
+    "<html><head><meta content=\"/data/rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ]
+  }
+ },
+ {
+  "status": "unavailable",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    403,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head></head><body></body></html>"
+   ]
+  }
+ },
+ {
+  "status": "invalid_link",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><meta content=\"//evil.org/rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ]
+  }
+ },
+ {
+  "status": "invalid_link",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><meta content=\"/../rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ]
+  }
+ },
+ {
+  "status": "conflict",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><meta content=\"/data/rules.json\" name=\"contact-policy\"><meta content=\"/other/rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ]
+  }
+ },
+ {
+  "status": "found_unvalidated",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><meta content=\"/data/rules.json\" name=\"contact-policy\"><meta content=\"https://example.org/data/rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ],
+   "https://example.org/data/rules.json": [
+    200,
+    "{\n  \"version\":\"0.1\",\n  \"domain\":\"example.org\",\n  \"revision\":7,\n  \"valid_from\":\"2027-01-01T00:00:00Z\",\n  \"valid_until\":\"2027-04-01T00:00:00Z\",\n  \"channels\":{\"email\":\"declined\",\"phone\":\"unspecified\",\"linkedin\":\"declined\",\"supplier_portal\":\"accepted\"},\n  \"preferred\":[\"supplier_portal\"],\n  \"interests\":[\"automation\",\"energy-efficiency\"],\n  \"excluded_topics\":[\"insurance\",\"webdesign\",\"recruiting\"],\n  \"routes\":[{\"id\":\"buy\",\"channel\":\"supplier_portal\",\"destination\":\"https://example.org/angebote\",\"topics\":[\"automation\"]}],\n  \"requests\":[{\"id\":\"rfq-17\",\"topic\":\"automation\",\"title\":\"Zeiterfassung für 35 Beschäftigte\",\"route\":\"buy\",\"deadline\":\"2027-02-01T00:00:00Z\",\"status\":\"open\"}],\n  \"directory\":{\"list\":true,\"publish_interests\":true,\"publish_requests\":true}\n}\n"
+   ]
+  }
+ },
+ {
+  "status": "invalid_document",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    200,
+    "<html>"
+   ]
+  }
+ },
+ {
+  "status": "invalid_document",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    200,
+    "{\n  \"version\":\"0.1\",\n  \"domain\":\"other.org\",\n  \"revision\":7,\n  \"valid_from\":\"2027-01-01T00:00:00Z\",\n  \"valid_until\":\"2027-04-01T00:00:00Z\",\n  \"channels\":{\"email\":\"declined\",\"phone\":\"unspecified\",\"linkedin\":\"declined\",\"supplier_portal\":\"accepted\"},\n  \"preferred\":[\"supplier_portal\"],\n  \"interests\":[\"automation\",\"energy-efficiency\"],\n  \"excluded_topics\":[\"insurance\",\"webdesign\",\"recruiting\"],\n  \"routes\":[{\"id\":\"buy\",\"channel\":\"supplier_portal\",\"destination\":\"https://other.org/angebote\",\"topics\":[\"automation\"]}],\n  \"requests\":[{\"id\":\"rfq-17\",\"topic\":\"automation\",\"title\":\"Zeiterfassung für 35 Beschäftigte\",\"route\":\"buy\",\"deadline\":\"2027-02-01T00:00:00Z\",\"status\":\"open\"}],\n  \"directory\":{\"list\":true,\"publish_interests\":true,\"publish_requests\":true}\n}\n"
+   ]
+  }
+ },
+ {
+  "status": "unsupported_version",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    200,
+    "{\n  \"version\":\"9.0\",\n  \"domain\":\"example.org\",\n  \"revision\":7,\n  \"valid_from\":\"2027-01-01T00:00:00Z\",\n  \"valid_until\":\"2027-04-01T00:00:00Z\",\n  \"channels\":{\"email\":\"declined\",\"phone\":\"unspecified\",\"linkedin\":\"declined\",\"supplier_portal\":\"accepted\"},\n  \"preferred\":[\"supplier_portal\"],\n  \"interests\":[\"automation\",\"energy-efficiency\"],\n  \"excluded_topics\":[\"insurance\",\"webdesign\",\"recruiting\"],\n  \"routes\":[{\"id\":\"buy\",\"channel\":\"supplier_portal\",\"destination\":\"https://example.org/angebote\",\"topics\":[\"automation\"]}],\n  \"requests\":[{\"id\":\"rfq-17\",\"topic\":\"automation\",\"title\":\"Zeiterfassung für 35 Beschäftigte\",\"route\":\"buy\",\"deadline\":\"2027-02-01T00:00:00Z\",\"status\":\"open\"}],\n  \"directory\":{\"list\":true,\"publish_interests\":true,\"publish_requests\":true}\n}\n"
+   ]
+  }
+ },
+ {
+  "status": "invalid_document",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><meta content=\"/data/rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ],
+   "https://example.org/data/rules.json": [
+    200,
+    "{}"
+   ]
+  }
+ },
+ {
+  "status": "linked_unavailable",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><meta content=\"/data/rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ],
+   "https://example.org/data/rules.json": [
+    302,
+    ""
+   ]
+  }
+ },
+ {
+  "status": "not_found",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head></head><body><meta content=\"/data/rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ]
+  }
+ },
+ {
+  "status": "invalid_link",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><meta content=\"\" name=\"contact-policy\"></head><body></body></html>"
+   ]
+  }
+ },
+ {
+  "status": "found_unvalidated",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    410,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><META CONTENT=\"/data/rules.json\" NAME=\"CONTACT-POLICY\"></head><body></body></html>"
+   ],
+   "https://example.org/data/rules.json": [
+    200,
+    "{\n  \"version\":\"0.1\",\n  \"domain\":\"example.org\",\n  \"revision\":7,\n  \"valid_from\":\"2027-01-01T00:00:00Z\",\n  \"valid_until\":\"2027-04-01T00:00:00Z\",\n  \"channels\":{\"email\":\"declined\",\"phone\":\"unspecified\",\"linkedin\":\"declined\",\"supplier_portal\":\"accepted\"},\n  \"preferred\":[\"supplier_portal\"],\n  \"interests\":[\"automation\",\"energy-efficiency\"],\n  \"excluded_topics\":[\"insurance\",\"webdesign\",\"recruiting\"],\n  \"routes\":[{\"id\":\"buy\",\"channel\":\"supplier_portal\",\"destination\":\"https://example.org/angebote\",\"topics\":[\"automation\"]}],\n  \"requests\":[{\"id\":\"rfq-17\",\"topic\":\"automation\",\"title\":\"Zeiterfassung für 35 Beschäftigte\",\"route\":\"buy\",\"deadline\":\"2027-02-01T00:00:00Z\",\"status\":\"open\"}],\n  \"directory\":{\"list\":true,\"publish_interests\":true,\"publish_requests\":true}\n}\n"
+   ]
+  }
+ },
+ {
+  "status": "linked_unavailable",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><meta content=\"/data/rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ],
+   "https://example.org/data/rules.json": [
+    0,
+    ""
+   ]
+  }
+ },
+ {
+  "note": "www input is reduced to the root domain, whose server redirects to www",
+  "status": "found_unvalidated",
+  "input": "https://www.example.org/hello",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    301,
+    "",
+    "https://www.example.org/contactpolicy.json"
+   ],
+   "https://www.example.org/contactpolicy.json": [
+    200,
+    "{\n  \"version\":\"0.1\",\n  \"domain\":\"example.org\",\n  \"revision\":7,\n  \"valid_from\":\"2027-01-01T00:00:00Z\",\n  \"valid_until\":\"2027-04-01T00:00:00Z\",\n  \"channels\":{\"email\":\"declined\",\"phone\":\"unspecified\",\"linkedin\":\"declined\",\"supplier_portal\":\"accepted\"},\n  \"preferred\":[\"supplier_portal\"],\n  \"interests\":[\"automation\",\"energy-efficiency\"],\n  \"excluded_topics\":[\"insurance\",\"webdesign\",\"recruiting\"],\n  \"routes\":[{\"id\":\"buy\",\"channel\":\"supplier_portal\",\"destination\":\"https://example.org/angebote\",\"topics\":[\"automation\"]}],\n  \"requests\":[{\"id\":\"rfq-17\",\"topic\":\"automation\",\"title\":\"Zeiterfassung für 35 Beschäftigte\",\"route\":\"buy\",\"deadline\":\"2027-02-01T00:00:00Z\",\"status\":\"open\"}],\n  \"directory\":{\"list\":true,\"publish_interests\":true,\"publish_requests\":true}\n}\n"
+   ]
+  }
+ },
+ {
+  "note": "http redirect targets are requested with https",
+  "status": "found_unvalidated",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    302,
+    "",
+    "http://www.example.org/contactpolicy.json"
+   ],
+   "https://www.example.org/contactpolicy.json": [
+    200,
+    "{\n  \"version\":\"0.1\",\n  \"domain\":\"example.org\",\n  \"revision\":7,\n  \"valid_from\":\"2027-01-01T00:00:00Z\",\n  \"valid_until\":\"2027-04-01T00:00:00Z\",\n  \"channels\":{\"email\":\"declined\",\"phone\":\"unspecified\",\"linkedin\":\"declined\",\"supplier_portal\":\"accepted\"},\n  \"preferred\":[\"supplier_portal\"],\n  \"interests\":[\"automation\",\"energy-efficiency\"],\n  \"excluded_topics\":[\"insurance\",\"webdesign\",\"recruiting\"],\n  \"routes\":[{\"id\":\"buy\",\"channel\":\"supplier_portal\",\"destination\":\"https://example.org/angebote\",\"topics\":[\"automation\"]}],\n  \"requests\":[{\"id\":\"rfq-17\",\"topic\":\"automation\",\"title\":\"Zeiterfassung für 35 Beschäftigte\",\"route\":\"buy\",\"deadline\":\"2027-02-01T00:00:00Z\",\"status\":\"open\"}],\n  \"directory\":{\"list\":true,\"publish_interests\":true,\"publish_requests\":true}\n}\n"
+   ]
+  }
+ },
+ {
+  "note": "root forwards every path to the www homepage",
+  "status": "found_unvalidated",
+  "trace": [
+   "https://example.org/contactpolicy.json",
+   "https://www.example.org/",
+   "https://example.org/",
+   "https://www.example.org/",
+   "https://www.example.org/contactpolicy.json"
+  ],
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    301,
+    "",
+    "https://www.example.org/"
+   ],
+   "https://www.example.org/": [
+    200,
+    "<html><head><meta content=\"/contactpolicy.json\" name=\"contact-policy\"></head><body></body></html>"
+   ],
+   "https://example.org/": [
+    301,
+    "",
+    "https://www.example.org/"
+   ],
+   "https://www.example.org/contactpolicy.json": [
+    200,
+    "{\n  \"version\":\"0.1\",\n  \"domain\":\"example.org\",\n  \"revision\":7,\n  \"valid_from\":\"2027-01-01T00:00:00Z\",\n  \"valid_until\":\"2027-04-01T00:00:00Z\",\n  \"channels\":{\"email\":\"declined\",\"phone\":\"unspecified\",\"linkedin\":\"declined\",\"supplier_portal\":\"accepted\"},\n  \"preferred\":[\"supplier_portal\"],\n  \"interests\":[\"automation\",\"energy-efficiency\"],\n  \"excluded_topics\":[\"insurance\",\"webdesign\",\"recruiting\"],\n  \"routes\":[{\"id\":\"buy\",\"channel\":\"supplier_portal\",\"destination\":\"https://example.org/angebote\",\"topics\":[\"automation\"]}],\n  \"requests\":[{\"id\":\"rfq-17\",\"topic\":\"automation\",\"title\":\"Zeiterfassung für 35 Beschäftigte\",\"route\":\"buy\",\"deadline\":\"2027-02-01T00:00:00Z\",\"status\":\"open\"}],\n  \"directory\":{\"list\":true,\"publish_interests\":true,\"publish_requests\":true}\n}\n"
+   ]
+  }
+ },
+ {
+  "note": "Japanese registry suffix, document hosted on a subdomain and declared on the root homepage",
+  "status": "found_unvalidated",
+  "input": "saiyo.shop.example.co.jp",
+  "pages": {
+   "https://example.co.jp/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.co.jp/": [
+    200,
+    "<html><head><meta content=\"https://shop.example.co.jp/data/rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ],
+   "https://shop.example.co.jp/data/rules.json": [
+    200,
+    "{\n  \"version\":\"0.1\",\n  \"domain\":\"example.co.jp\",\n  \"revision\":7,\n  \"valid_from\":\"2027-01-01T00:00:00Z\",\n  \"valid_until\":\"2027-04-01T00:00:00Z\",\n  \"channels\":{\"email\":\"declined\",\"phone\":\"unspecified\",\"linkedin\":\"declined\",\"supplier_portal\":\"accepted\"},\n  \"preferred\":[\"supplier_portal\"],\n  \"interests\":[\"automation\",\"energy-efficiency\"],\n  \"excluded_topics\":[\"insurance\",\"webdesign\",\"recruiting\"],\n  \"routes\":[{\"id\":\"buy\",\"channel\":\"supplier_portal\",\"destination\":\"https://example.org/angebote\",\"topics\":[\"automation\"]}],\n  \"requests\":[{\"id\":\"rfq-17\",\"topic\":\"automation\",\"title\":\"Zeiterfassung für 35 Beschäftigte\",\"route\":\"buy\",\"deadline\":\"2027-02-01T00:00:00Z\",\"status\":\"open\"}],\n  \"directory\":{\"list\":true,\"publish_interests\":true,\"publish_requests\":true}\n}\n"
+   ]
+  }
+ },
+ {
+  "note": "foreign host with the same ending",
+  "status": "invalid_link",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><meta content=\"https://notexample.org/rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ]
+  }
+ },
+ {
+  "note": "redirect to a foreign host is not followed",
+  "status": "unavailable",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    301,
+    "",
+    "https://example.com/contactpolicy.json"
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head></head><body></body></html>"
+   ]
+  }
+ },
+ {
+  "note": "at most three redirects",
+  "status": "unavailable",
+  "trace": [
+   "https://example.org/contactpolicy.json",
+   "https://example.org/contactpolicy.json",
+   "https://example.org/contactpolicy.json",
+   "https://example.org/contactpolicy.json",
+   "https://example.org/"
+  ],
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    302,
+    "",
+    "/contactpolicy.json"
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head></head><body></body></html>"
+   ]
+  }
+ },
+ {
+  "note": "document names a subdomain instead of the root domain",
+  "status": "invalid_document",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    301,
+    "",
+    "https://www.example.org/contactpolicy.json"
+   ],
+   "https://www.example.org/contactpolicy.json": [
+    200,
+    "{\n  \"version\":\"0.1\",\n  \"domain\":\"www.example.org\",\n  \"revision\":7,\n  \"valid_from\":\"2027-01-01T00:00:00Z\",\n  \"valid_until\":\"2027-04-01T00:00:00Z\",\n  \"channels\":{\"email\":\"declined\",\"phone\":\"unspecified\",\"linkedin\":\"declined\",\"supplier_portal\":\"accepted\"},\n  \"preferred\":[\"supplier_portal\"],\n  \"interests\":[\"automation\",\"energy-efficiency\"],\n  \"excluded_topics\":[\"insurance\",\"webdesign\",\"recruiting\"],\n  \"routes\":[{\"id\":\"buy\",\"channel\":\"supplier_portal\",\"destination\":\"https://example.org/angebote\",\"topics\":[\"automation\"]}],\n  \"requests\":[{\"id\":\"rfq-17\",\"topic\":\"automation\",\"title\":\"Zeiterfassung für 35 Beschäftigte\",\"route\":\"buy\",\"deadline\":\"2027-02-01T00:00:00Z\",\"status\":\"open\"}],\n  \"directory\":{\"list\":true,\"publish_interests\":true,\"publish_requests\":true}\n}\n"
+   ]
+  }
+ },
+ {
+  "note": "linked document may redirect within the root domain",
+  "status": "found_unvalidated",
+  "pages": {
+   "https://example.org/contactpolicy.json": [
+    404,
+    ""
+   ],
+   "https://example.org/": [
+    200,
+    "<html><head><meta content=\"/data/rules.json\" name=\"contact-policy\"></head><body></body></html>"
+   ],
+   "https://example.org/data/rules.json": [
+    308,
+    "",
+    "https://www.example.org/data/rules.json"
+   ],
+   "https://www.example.org/data/rules.json": [
+    200,
+    "{\n  \"version\":\"0.1\",\n  \"domain\":\"example.org\",\n  \"revision\":7,\n  \"valid_from\":\"2027-01-01T00:00:00Z\",\n  \"valid_until\":\"2027-04-01T00:00:00Z\",\n  \"channels\":{\"email\":\"declined\",\"phone\":\"unspecified\",\"linkedin\":\"declined\",\"supplier_portal\":\"accepted\"},\n  \"preferred\":[\"supplier_portal\"],\n  \"interests\":[\"automation\",\"energy-efficiency\"],\n  \"excluded_topics\":[\"insurance\",\"webdesign\",\"recruiting\"],\n  \"routes\":[{\"id\":\"buy\",\"channel\":\"supplier_portal\",\"destination\":\"https://example.org/angebote\",\"topics\":[\"automation\"]}],\n  \"requests\":[{\"id\":\"rfq-17\",\"topic\":\"automation\",\"title\":\"Zeiterfassung für 35 Beschäftigte\",\"route\":\"buy\",\"deadline\":\"2027-02-01T00:00:00Z\",\"status\":\"open\"}],\n  \"directory\":{\"list\":true,\"publish_interests\":true,\"publish_requests\":true}\n}\n"
+   ]
+  }
+ }
+]

@@ -1,0 +1,14 @@
+{
+  "version":"0.1",
+  "domain":"example.org",
+  "revision":7,
+  "valid_from":"2027-01-01T00:00:00Z",
+  "valid_until":"2027-04-01T00:00:00Z",
+  "channels":{"email":"declined","phone":"unspecified","linkedin":"declined","supplier_portal":"accepted"},
+  "preferred":["supplier_portal"],
+  "interests":["automation","energy-efficiency"],
+  "excluded_topics":["insurance","webdesign","recruiting"],
+  "routes":[{"id":"buy","channel":"supplier_portal","destination":"https://example.org/angebote","topics":["automation"]}],
+  "requests":[{"id":"rfq-17","topic":"automation","title":"Zeiterfassung für 35 Beschäftigte","route":"buy","deadline":"2027-02-01T00:00:00Z","status":"open"}],
+  "directory":{"list":true,"publish_interests":true,"publish_requests":true}
+}

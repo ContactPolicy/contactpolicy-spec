@@ -1,0 +1,15 @@
+{
+ "example.org": "example.org",
+ "www.example.org": "example.org",
+ "a.b.example.de": "example.de",
+ "www.example.co.jp": "example.co.jp",
+ "saiyo.shop.example.co.jp": "example.co.jp",
+ "example.okayama.jp": "example.okayama.jp",
+ "www.example.okayama.okayama.jp": "example.okayama.okayama.jp",
+ "www.city.kawasaki.jp": "city.kawasaki.jp",
+ "www.example.foo.kawasaki.jp": "example.foo.kawasaki.jp",
+ "www.example.co.uk": "example.co.uk",
+ "someone.github.io": "someone.github.io",
+ "co.jp": "co.jp",
+ "www.example.unlisted": "example.unlisted"
+}
