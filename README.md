@@ -30,6 +30,8 @@ Laws vary by jurisdiction and can impose conditions on commercial contact regard
 
 For example, [Germany's UWG section 7](https://www.gesetze-im-internet.de/uwg_2004/__7.html) generally requires prior express consent for electronic advertising, subject to a specified existing-customer exception. Advertising calls to consumers require prior express consent, while calls to other market participants require at least presumed consent. A relevant product or an unlisted topic alone does not establish either kind of consent. This is an educational overview, not a country-by-country legal assessment.
 
+Start with the [practical guide](GETTING-STARTED.md) and review the [project changelog](CHANGELOG.md).
+
 ## At a glance
 
 1. The operator publishes a JSON document and optionally points to it from the homepage.
